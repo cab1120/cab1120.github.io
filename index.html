@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="周煊毅的 Unity 游戏客户端与 AI 桌面应用作品集。" />
+    <meta name="theme-color" content="#080b12" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080b12'/%3E%3Cpath d='M15 16h34v32H15z' fill='none' stroke='%2366e3ff' stroke-width='3'/%3E%3Cpath d='M22 25h20L22 39h20' fill='none' stroke='%23f3f6fa' stroke-width='4'/%3E%3C/svg%3E" />
+    <title>周煊毅｜Unity 客户端作品集</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">ZX</span>
+        <span>PORTFOLIO / 2026</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> GAME CLIENT · UNITY · AI</p>
+          <h1 id="hero-title">周煊毅</h1>
+          <p class="hero-role">游戏客户端 / Unity 客户端开发</p>
+          <p class="hero-summary">
+            专注于游戏系统、交互体验与工程实现。拥有战棋 Gameplay、可视化剧情工具、
+            3D 解谜与 Windows AI 桌宠的完整开发实践。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">浏览作品</a>
+            <a class="button" href="./resume-public.pdf" target="_blank" rel="noopener">查看简历</a>
+          </div>
+        </div>
+        <div class="hero-index" aria-label="作品概览">
+          <span class="index-number">05</span>
+          <span class="index-label">SELECTED<br />PROJECTS</span>
+          <div class="index-orbit" aria-hidden="true"><i></i></div>
+        </div>
+        <a class="scroll-cue" href="#projects">SCROLL TO ARCHIVE <span>↓</span></a>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-no">01 / SELECTED WORK</p>
+            <h2 id="projects-title">项目档案</h2>
+          </div>
+          <p>五个项目，从桌面 AI 客户端到独立游戏与 Game Jam 实践。</p>
+        </div>
+        <div class="project-list" id="project-list"></div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="section-no">02 / PROFILE</p>
+          <h2 id="about-title">关于我</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            计算机科学与技术专业本科在读，具备 Unity 游戏客户端与桌面客户端开发经验。
+            能够独立推进从需求分析、系统设计到功能落地与交付的完整流程。
+          </p>
+          <div class="capabilities" aria-label="技术方向">
+            <span>Unity / C#</span><span>C++ / Win32</span><span>Gameplay</span>
+            <span>SQLite</span><span>LLM API</span><span>UI / 交互</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <p class="section-no">03 / CONTACT</p>
+        <h2 id="contact-title">期待一起创造<br />值得记住的体验。</h2>
+        <div class="contact-links">
+          <a href="mailto:cabcab1120@gmail.com">cab@gameproductors.top ↗</a>
+          <a href="https://github.com/cab1120" target="_blank" rel="noopener">GitHub / cab1120 ↗</a>
+          <a href="./resume-public.pdf" download>下载公开版简历 ↓</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> 周煊毅</span>
+      <span>BUILT FOR THE NEXT ADVENTURE</span>
+    </footer>
+
+    <dialog class="media-dialog" id="media-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="关闭">×</button>
+      <div class="video-stage" id="video-stage"></div>
+      <div class="dialog-copy">
+        <p class="section-no">PROJECT DEMO</p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-note"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
