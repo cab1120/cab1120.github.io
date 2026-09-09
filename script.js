@@ -37,8 +37,8 @@ const projects = [
     accent: "#a58cff",
     description: "以视觉错觉为核心机制的独立 3D 解谜游戏，独立完成程序、美术、关卡设计与最终交付。",
     points: ["基于透视原理的视距变换机制", "完整关卡逻辑与交互物体系统", "URP 与 ShaderGraph 视觉表现"],
-    image: "",
-    video: "https://www.bilibili.com/video/BV12yb76TEzH",
+    image: "./pic/Illusion.jpg",
+    video: "https://www.bilibili.com/video/BV1UXYt6jE1c",
     download: "https://github.com/cab1120/GameLearn/releases/download/v1.0.0/Illusion.zip"
   },
   {
