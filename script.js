@@ -66,8 +66,8 @@ const projects = [
     description: "围绕迷宫主题完成的 Game Jam 项目，聚焦界面、交互、美术资源接入与工程整合。",
     points: ["客户端 UI 功能", "美术资源接入", "Unity 工程联调与交付"],
     image: "./pic/Maze.png",
-    video: "https://github.com/JunLangBai/JIBITE6/releases/download/v1.0.0/default.zip",
-    download: ""
+    video: "https://www.bilibili.com/video/BV1Dvb76VE6o",
+    download: "https://github.com/ETN-xun/spotlight/releases/download/v1.3/Y.U.N.A1.3.zip"
   }
 ];
 
